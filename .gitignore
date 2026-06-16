@@ -1,0 +1,11 @@
+# KNIME
+*.log
+.metadata/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# PDF presentations (kept out of repo)
+*.pdf
